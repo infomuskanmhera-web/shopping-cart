@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🛍 Modern Mart</h1>
+      <div class="nav">
+        <ul>
+          <li> <a href="./index.html">Home</a></li>
+        </ul>
+        <ul>
+          <li> <a href="#">About</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Store</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Sale</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+       <a href="cart.html"><div class="cart-icon">🛒  <span id="cartCount">0</span></div></a>
+    </header>
+
+    <main>
+      <div id="products">
+        <div class="row">
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/blueberry-1.webp" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Blueberry</h3>
+              <h5>125 g</h5>
+              <p>₹207</p>
+              <button onclick="addToCart('Blueberry', 125)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/papaya.jpg" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Papaya</h3>
+              <h5>700 g-1.5kg-(1 pc)</h5>
+              <p>₹60</p>
+              <button onclick="addToCart('papaya', 60)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/gauva.jpg" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Guava</h3>
+              <h5>1 kg</h5>
+              <p>₹90</p>
+              <button onclick="addToCart('Guava', 90)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row2">
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/pomegranate.jpg" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Pomegranate</h3>
+              <h5>1 kg - (5-6 pcs per kg)</h5>
+              <p>₹225</p>
+              <button onclick="addToCart('Pomegranate', 225)">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/apple.jpg" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Apple</h3>
+              <h5>4 pcs - (Approx. 510 to 560 g)</h5>
+              <p>₹125</p>
+              <button onclick="addToCart('Apple', 125)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-row">
+            <div class="product-img">
+              <img src="../images/orange.jpg" alt="" />
+            </div>
+            <div class="product-text">
+              <h6>fresho!</h6>
+              <h3>Orange</h3>
+              <h5>1 kg - (Approx. 6-8 pcs)</h5>
+              <p>₹70</p>
+              <button onclick="addToCart('Orange', 70)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+         <div class="pagination">
+           <button class="btn1" onclick="backbtn()">Prev</button>
+                <ul>
+             <li class="link"><a href="./index.html">1</a></li>
+             <li class="link"><a href="./page2.html">2</a></li>
+             <li class="link"><a href="./page3.html">3</a></li>
+           </ul>
+           <button class="btn2" onclick="nextbtn()">Next</button>
+         </div>
+      </div>
+     </div>
+    </div>
+    </main>
+    <script src="script.js"></script> 
+  
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart - Modern Mart</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🛍 Modern Mart</h1>
+      <div class="nav">
+        <ul>
+          <li> <a href="./index.html">Home</a></li>
+        </ul>
+        <ul>
+          <li>About</li>
+        </ul>
+        <ul>
+          <li>Store</li>
+        </ul>
+        <ul>
+          <li>Sale</li>
+        </ul>
+        <ul>
+          <li>Contact us</li>
+        </ul>
+      </div>
+
+      <a href="cart.html">
+        <div class="cart-icon">🛒 <span id="cartCount">0</span></div>
+      </a>
+    </header>
+
+    <main>
+      <div class="your-cart">
+        <h2>Your Cart</h2>
+        <ul id="cart"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+        <button id="payBtn" onclick="pay()">Pay</button>
+      </div>
+    </main>
+
+    <script src="./cart.js"></script>
+    <script src="./pagination.js"></script>
+  </body>
+</html>

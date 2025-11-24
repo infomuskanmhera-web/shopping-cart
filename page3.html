@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+     <header>
+      <h1>🛍 Modern Mart</h1>
+      <div class="nav">
+        <ul>
+          <li> <a href="./index.html">Home</a></li>
+        </ul>
+        <ul>
+          <li> <a href="#">About</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Store</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Sale</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+       <a href="cart.html"><div class="cart-icon">🛒  <span id="cartCount">0</span></div></a>
+    </header>
+ 
+    <div id="products">
+    <div class="row">
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/mosambi.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Mosambi</h3>
+          <h5>2kg</h5>
+          <p>₹153</p>
+          <button onclick="addToCart('Mosambi', 153)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/Pear.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Pear</h3>
+          <h5>2 pcs - (Approx. 280 g - 320 g)</h5>
+          <p>₹60</p>
+          <button onclick="addToCart('Pear', 65)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/custard-apple.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Custard Apple</h3>
+          <h5>1 kg</h5>
+          <p>₹140</p>
+          <button onclick="addToCart('custard-apple', 90)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+        <div class="row">
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/cocounut.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Tender Coconut</h3>
+          <h5>1 pc</h5>
+          <p>₹59</p>
+          <button onclick="addToCart('Tender Coconut', 59)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/pineapple.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Pineapple</h3>
+          <h5>1 pc - 800 g -1000 g</h5>
+          <p>₹57</p>
+          <button onclick="addToCart('Pineapple', 57)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-row">
+        <div class="product-img">
+          <img src="../images/plum.jpg" alt="" />
+        </div>
+        <div class="product-text">
+          <h6>fresho!</h6>
+          <h3>Plum</h3>
+          <h5>1 kg</h5>
+          <p>₹305</p>
+          <button onclick="addToCart('Plum', 305)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="container">
+      <div class="pagination">
+        <button class="btn1" onclick="backbtn()">Prev</button>
+        <ul>
+          <li class="link"><a href="./index.html">1</a></li>
+          <li class="link"><a href="./page2.html">2</a></li>
+          <li class="link"><a href="./page3.html">3</a></li>
+        </ul>
+        <button class="btn2" onclick="nextbtn()">Next</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script src="./pagination.js"></script>
+  </body>
+</html>
